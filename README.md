@@ -1,88 +1,123 @@
-<h1 align="center">Abdulrahman</h1>
-<p align="center"><strong>SaaS Founder &amp; Software Product Builder</strong></p>
-<p align="center">Web Applications &nbsp; · &nbsp; E-commerce &nbsp; · &nbsp; Digital Solutions<br>Riyadh, Saudi Arabia</p>
+<h1 align="center">Abdulrahman Alhatti</h1>
+<p align="center"><strong>Forward Deployed Engineering · Applied AI &amp; Enterprise Solutions</strong></p>
+<p align="center">Business requirements &nbsp; · &nbsp; AI prototyping &nbsp; · &nbsp; Integration &amp; reliability<br>Riyadh, Saudi Arabia</p>
 <p align="center">
-  <a href="https://abdulrahman-studio.onrender.com/"><strong>Portfolio / معرض الأعمال</strong></a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/abdulrahman-alhatti">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="mailto:abdulrahmanalhatti@gmail.com">Email</a>
+  <a href="mailto:abdulrahmanalhatti@gmail.com">Email</a> &nbsp; · &nbsp;
+  <a href="#public-engineering-portfolio">Engineering portfolio</a>
 </p>
 
 ---
 
 ## About
 
-I build digital products that turn business needs into practical software — from SaaS platforms and e-commerce experiences to business websites and interactive applications. My approach combines product strategy, user experience, software development, technical oversight and release verification. A professional background in software quality adds a strong focus on reliability and customer experience.
+I am a software quality and enterprise delivery professional with **3+ years of experience across technical support, banking QA and UAT**, alongside independent AI and SaaS product projects.
 
-أبني منتجات رقمية ومنصات SaaS ومتاجر إلكترونية وتجارب ويب للشركات، انطلاقًا من احتياجات العمل وحتى التنفيذ والنشر والتحسين. أستفيد من خبرتي المهنية في جودة البرمجيات وممارسات التطوير والمراجعة لتقديم تجارب واضحة وموثوقة.
+My focus is forward deployed engineering: understanding business requirements, shaping practical solutions, prototyping with AI, and validating that the resulting workflows are reliable, testable and aligned with business objectives.
 
-## Selected work
+أعمل في جودة البرمجيات وتسليم الحلول المؤسسية، وأطوّر مشاريع مستقلة في الذكاء الاصطناعي ومنتجات SaaS، مع التركيز على فهم المشكلة، بناء الحل، التكامل، والتحقق من الجودة والقيمة التجارية.
+
+## Featured AI & SaaS projects
+
+### Mujaser | Capital & Inventory Optimization SaaS
+**Independent product in development · E-commerce decision support**
+
+- **Problem:** Merchants must allocate limited purchasing capital across inventory while balancing demand, cash reserves and supplier constraints.
+- **My contribution:** Defined decision-support requirements, scoped merchant purchasing workflows, directed AI-assisted prototyping and reviewed integration and optimization test evidence.
+- **Engineering focus:** Capital allocation, data validation, constraint-based optimization and verification before decisions are approved.
+
+### FounderHQ | AI Agent Orchestration
+**Independent project · Private beta**
+
+- **Problem:** Organizing AI-assisted work while retaining human oversight, execution boundaries and traceability.
+- **My contribution:** Defined product requirements, model routing and human approval controls; reviewed pilot and interface acceptance evidence.
+- **Engineering focus:** Agent workflows, model routing, human-in-the-loop approvals, failure handling and reliability.
+
+### Miyar AI | Arabic LLM Evaluation Lab
+**Independent research and engineering project · In progress**
+
+- Building a lab for evaluating Arabic large language models.
+- Focused on designing reproducible benchmarks, evaluation workflows and reusable tooling.
+- Benchmark outcomes are not claimed until measured and documented.
+
+Private product source code, credentials and operational details are not part of this public profile.
+
+## Enterprise delivery experience
+
+- **Banking QA / UAT:** Functional, regression and end-to-end validation of banking and credit workflows; business rules, approvals, defect investigation, stakeholder coordination and release readiness.
+- **Integration &amp; quality:** API-related security requirements and testing collaboration, workflow validation and reproducible defect reporting.
+- **Technical support:** Level 2 incident investigation and SQL-based data analysis, with escalation and collaboration across technical teams.
+
+## Engineering capabilities
+
+| Area | Focus |
+| --- | --- |
+| Customer &amp; solution delivery | Requirements analysis, solution scoping, workflow mapping and stakeholder collaboration |
+| Applied AI | AI-assisted prototyping, agent workflows, model routing, human approval and evaluation planning |
+| Systems &amp; integration | SQL, REST API testing exposure, data validation and Git/GitHub |
+| Quality &amp; reliability | UAT, regression, end-to-end testing, defect triage and release verification |
+| Technical foundations | Python, LLM integration and retrieval-augmented generation (RAG) |
+
+Selected project stacks include React, TypeScript, PostgreSQL, Python/FastAPI and Docker. These describe the technologies used across projects, not a claim of equal proficiency in every technology.
+
+## Public engineering portfolio
+
+Explore architecture summaries, implementation scope, design previews and quality documentation in my [public project showcase](showcase/packages/README.md). The projects below remain available as examples of product development and quality-focused delivery.
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://sanead.com"><img src="showcase/images/sanead.png" alt="Sanead learning experience design" width="100%"></a>
+<a href="https://github.com/Abdulrahmnh/sanead-showcase"><img src="showcase/images/sanead.png" alt="Sanead certification preparation platform" width="100%"></a>
 <h3>Sanead | سنيد</h3>
-<strong>Education technology · Live SaaS</strong>
-<p>Certification preparation platform with guided learning, exam simulation and progress tracking.</p>
-<p><a href="https://sanead.com">Visit product</a> · <a href="https://github.com/Abdulrahmnh/sanead-showcase">Project repository</a></p>
+<strong>Education technology · Independent SaaS</strong>
+<p>Certification preparation with guided learning, exam simulation and progress tracking.</p>
+<p><a href="https://sanead.com">Product website</a> · <a href="https://github.com/Abdulrahmnh/sanead-showcase">Public project showcase</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://nasaq-commerce-demo-khhq.onrender.com"><img src="showcase/images/nasaq-commerce.png" alt="NASAQ Commerce storefront design" width="100%"></a>
+<a href="https://github.com/Abdulrahmnh/nasaq-commerce-showcase"><img src="showcase/images/nasaq-commerce.png" alt="NASAQ Commerce storefront design" width="100%"></a>
 <h3>NASAQ Commerce</h3>
 <strong>Custom e-commerce · Working demo</strong>
-<p>Bilingual retail experience, server-backed catalogue and checkout, order management and simulated payment.</p>
-<p><a href="https://nasaq-commerce-demo-khhq.onrender.com">Try the demo</a> · <a href="https://github.com/Abdulrahmnh/nasaq-commerce-showcase">Project repository</a></p>
+<p>Bilingual storefront, server-backed catalogue, order management and simulated checkout.</p>
+<p><a href="https://github.com/Abdulrahmnh/nasaq-commerce-showcase">Public project showcase</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://al-rashid-preview.onrender.com"><img src="showcase/images/hospitality.png" alt="Restaurant ordering experience design" width="100%"></a>
+<a href="https://github.com/Abdulrahmnh/hospitality-showcase"><img src="showcase/images/hospitality.png" alt="Hospitality ordering experience design" width="100%"></a>
 <h3>Hospitality &amp; Digital Ordering</h3>
 <strong>Food &amp; beverage · Independent concepts</strong>
-<p>Interactive menus, branch selection and mobile-first pickup ordering experiences.</p>
-<p><a href="https://al-rashid-preview.onrender.com">View concept</a> · <a href="https://github.com/Abdulrahmnh/hospitality-showcase">Project repository</a></p>
+<p>Interactive menus, branch selection and mobile-first ordering concepts.</p>
+<p><a href="https://github.com/Abdulrahmnh/hospitality-showcase">Public project showcase</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://dawserve-faisal-preview-1123.onrender.com"><img src="showcase/images/dawserve.png" alt="DawServe catalogue website design" width="100%"></a>
+<a href="https://github.com/Abdulrahmnh/dawserve-showcase"><img src="showcase/images/dawserve.png" alt="DawServe B2B catalogue website design" width="100%"></a>
 <h3>DawServe</h3>
 <strong>Healthcare B2B · Independent concept</strong>
-<p>Arabic/English product catalogue, quotation-request experience and WordPress implementation.</p>
-<p><a href="https://dawserve-faisal-preview-1123.onrender.com">View concept</a> · <a href="https://github.com/Abdulrahmnh/dawserve-showcase">Project repository</a></p>
+<p>Bilingual product catalogue, quotation-request experience and WordPress implementation.</p>
+<p><a href="https://github.com/Abdulrahmnh/dawserve-showcase">Public project showcase</a></p>
 </td>
 </tr>
 </table>
 
-*Images are design previews. Live products, working demonstrations and independent concepts are identified separately. Concept sites are not official commissioned client deliveries. Payment and restaurant ordering demonstrations do not process real transactions.*
+*Images are design previews. Independent concepts are not represented as commissioned client deliveries. Demonstration payment and ordering workflows do not process real transactions.*
 
-[Explore more projects in my bilingual portfolio](https://abdulrahman-studio.onrender.com/).
+## Education & certification
 
-## Engineering showcase
+- **BSc in Computer Science** — Arab Open University
+- **ISTQB® Certified Tester — Foundation Level (CTFL)**
+- Arabic (native) · English
 
-Explore project-level architecture, scope, design screenshots and quality evidence in the [public project showcase](showcase/packages/README.md), or open the dedicated repositories above. The commercial implementations remain private.
+<details>
+<summary>Earlier programming and learning projects</summary>
 
-## What I work on
+- [BMI Calculator](https://github.com/Abdulrahmnh/BMI-Calculator)
+- [Quiz App](https://github.com/Abdulrahmnh/Quiz_App)
+- [Library CLI](https://github.com/Abdulrahmnh/LibraryCliApp)
 
-| Area | Focus |
-| --- | --- |
-| SaaS & product development | Product strategy, requirements, prototypes and scalable product design |
-| E-commerce & web solutions | Storefronts, checkout experiences, business websites and digital catalogues |
-| User experience | Arabic/English interfaces, responsive layouts and customer journeys |
-| Engineering & delivery | API integration, GitHub, deployments and continuous improvement |
-| Quality & reliability | Professional QA background, functional validation and release verification |
+These repositories document my earlier learning and are separate from my current product work.
 
-## Technology stack across projects
-
-React · TypeScript · JavaScript · HTML/CSS · Python/FastAPI · PostgreSQL · WordPress/PHP · GitHub · Docker · Render
-
-## Education & professional certification
-
-- Bachelor of Science in Computer Science
-- ISTQB® Certified Tester Foundation Level (CTFL)
-
-## Earlier learning projects
-
-My public repositories also include earlier programming exercises and learning projects, including [BMI Calculator](https://github.com/Abdulrahmnh/BMI-Calculator), [Quiz App](https://github.com/Abdulrahmnh/Quiz_App) and [Library CLI](https://github.com/Abdulrahmnh/LibraryCliApp). These represent my learning journey rather than my current product portfolio.
+</details>
 
 ---
 
-<p align="center">Product thinking · Quality by design · Continuous learning</p>
+<p align="center"><strong>Understand the workflow. Build the right solution. Verify the outcome.</strong></p>
