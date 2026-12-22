@@ -1,9 +1,11 @@
 # Public project showcase
 
-Independent project documentation, design screenshots and engineering scope. These packages are self-contained, with no private product source code.
+Independent engineering case studies, project documentation, design screenshots and quality evidence. These packages are self-contained, with no private product source code.
 
 | Project | Status | Documentation |
 | --- | --- | --- |
+| Mujaser | Capital & inventory optimization · In development | [Case study](mujaser/README.md) · [Architecture](mujaser/docs/architecture.md) · [Verification](mujaser/docs/verification.md) |
+| FounderHQ | Human-governed AI orchestration · Private beta | [Case study](founderhq/README.md) · [Architecture](founderhq/docs/architecture.md) · [Verification](founderhq/docs/verification.md) |
 | NASAQ Commerce | Working demo | [Overview](nasaq-commerce/README.md) · [Architecture & QA](nasaq-commerce/docs/architecture.md) |
 | Sanead | Live independent SaaS | [Overview](sanead/README.md) · [Architecture & QA](sanead/docs/architecture.md) |
 | DawServe | Independent B2B concept | [Overview](dawserve/README.md) · [Architecture & QA](dawserve/docs/architecture.md) |

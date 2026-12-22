@@ -26,12 +26,16 @@ My focus is forward deployed engineering: understanding business requirements, s
 - **My contribution:** Defined decision-support requirements, scoped merchant purchasing workflows, directed AI-assisted prototyping and reviewed integration and optimization test evidence.
 - **Engineering focus:** Capital allocation, data validation, constraint-based optimization and verification before decisions are approved.
 
+**[Engineering case study](showcase/packages/mujaser/README.md)** · [Architecture](showcase/packages/mujaser/docs/architecture.md) · [Verification](showcase/packages/mujaser/docs/verification.md)
+
 ### FounderHQ | AI Agent Orchestration
 **Independent project · Private beta**
 
 - **Problem:** Organizing AI-assisted work while retaining human oversight, execution boundaries and traceability.
 - **My contribution:** Defined product requirements, model routing and human approval controls; reviewed pilot and interface acceptance evidence.
 - **Engineering focus:** Agent workflows, model routing, human-in-the-loop approvals, failure handling and reliability.
+
+**[Engineering case study](showcase/packages/founderhq/README.md)** · [Architecture](showcase/packages/founderhq/docs/architecture.md) · [Verification](showcase/packages/founderhq/docs/verification.md)
 
 ### Miyar AI | Arabic LLM Evaluation Lab
 **Independent research and engineering project · In progress**
